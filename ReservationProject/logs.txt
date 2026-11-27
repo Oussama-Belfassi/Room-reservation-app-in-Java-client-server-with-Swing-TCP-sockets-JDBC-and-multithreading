@@ -1,0 +1,79 @@
+2026-11-27 10:20:07 | - | DEMARRAGE | Serveur en écoute sur le port 5001
+2026-11-27 10:21:30 | - | CONNEXION | Client connecté : /127.0.0.1:52063
+2026-11-27 10:21:30 | - | LOGIN | ECHEC - Erreur de base de données : Could not connect to address=(host=localhost)(port=3306)(type=master) : Socket fail to connect to host:localhost, port:3306. Connection refused: getsockopt
+2026-11-27 10:21:30 | - | DECONNEXION | Client déconnecté : /127.0.0.1:52063
+2026-11-27 10:22:25 | - | CONNEXION | Client connecté : /127.0.0.1:52076
+2026-11-27 10:22:25 | - | LOGIN | ECHEC - Erreur de base de données : Could not connect to address=(host=localhost)(port=3306)(type=master) : Socket fail to connect to host:localhost, port:3306. Connection refused: getsockopt
+2026-11-27 10:22:25 | - | DECONNEXION | Client déconnecté : /127.0.0.1:52076
+2026-11-27 10:24:18 | - | CONNEXION | Client connecté : /127.0.0.1:64433
+2026-11-27 10:24:18 | - | LOGIN | ECHEC - Email ou mot de passe incorrect.
+2026-11-27 10:24:18 | - | DECONNEXION | Client déconnecté : /127.0.0.1:64433
+2026-11-27 10:24:35 | - | CONNEXION | Client connecté : /127.0.0.1:64439
+2026-11-27 10:24:35 | admin@ecole.ma | LOGIN | SUCCES - Bienvenue Administrateur.
+2026-11-27 10:24:35 | admin@ecole.ma | STATS | SUCCES - Statistiques
+2026-11-27 10:24:35 | admin@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:24:35 | admin@ecole.ma | LIST_RESERVATIONS | SUCCES - Réservations
+2026-11-27 10:24:36 | admin@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:24:40 | admin@ecole.ma | LIST_RESERVATIONS | SUCCES - Réservations
+2026-11-27 10:24:40 | admin@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:24:44 | admin@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:24:45 | admin@ecole.ma | STATS | SUCCES - Statistiques
+2026-11-27 10:24:53 | admin@ecole.ma | LIST_RESERVATIONS | SUCCES - Réservations
+2026-11-27 10:24:53 | admin@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:24:55 | admin@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:24:57 | admin@ecole.ma | LOGOUT | SUCCES - Déconnexion.
+2026-11-27 10:24:57 | admin@ecole.ma | DECONNEXION | Client déconnecté : /127.0.0.1:64439
+2026-11-27 10:25:56 | - | CONNEXION | Client connecté : /127.0.0.1:65160
+2026-11-27 10:25:56 | admin@ecole.ma | LOGIN | SUCCES - Bienvenue Administrateur.
+2026-11-27 10:25:56 | admin@ecole.ma | STATS | SUCCES - Statistiques
+2026-11-27 10:25:57 | admin@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:25:57 | admin@ecole.ma | LIST_RESERVATIONS | SUCCES - Réservations
+2026-11-27 10:25:57 | admin@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:25:59 | admin@ecole.ma | LIST_RESERVATIONS | SUCCES - Réservations
+2026-11-27 10:25:59 | admin@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:26:02 | admin@ecole.ma | LIST_RESERVATIONS | SUCCES - Réservations
+2026-11-27 10:26:02 | admin@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:26:13 | admin@ecole.ma | SEARCH_RESERVATIONS | SUCCES - Recherche « Amphi1 »
+2026-11-27 10:26:16 | admin@ecole.ma | LIST_RESERVATIONS | SUCCES - Réservations
+2026-11-27 10:26:16 | admin@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:26:26 | admin@ecole.ma | SEARCH_RESERVATIONS | SUCCES - Recherche « Ahmed »
+2026-11-27 10:26:34 | admin@ecole.ma | SEARCH_RESERVATIONS | SUCCES - Recherche « Amphi 1 »
+2026-11-27 10:26:37 | admin@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:26:42 | admin@ecole.ma | LIST_RESERVATIONS | SUCCES - Réservations
+2026-11-27 10:26:42 | admin@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:26:46 | admin@ecole.ma | LIST_RESERVATIONS | SUCCES - Réservations
+2026-11-27 10:26:46 | admin@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:26:51 | admin@ecole.ma | STATS | SUCCES - Statistiques
+2026-11-27 10:26:51 | admin@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:26:51 | admin@ecole.ma | LIST_RESERVATIONS | SUCCES - Réservations
+2026-11-27 10:26:51 | admin@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:27:18 | admin@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:27:20 | admin@ecole.ma | STATS | SUCCES - Statistiques
+2026-11-27 10:28:09 | admin@ecole.ma | LIST_RESERVATIONS | SUCCES - Réservations
+2026-11-27 10:28:09 | admin@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:28:13 | admin@ecole.ma | SEARCH_RESERVATIONS | SUCCES - Recherche « Ahmed »
+2026-11-27 10:28:19 | admin@ecole.ma | LIST_RESERVATIONS | SUCCES - Réservations
+2026-11-27 10:28:19 | admin@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:28:49 | admin@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:28:52 | admin@ecole.ma | STATS | SUCCES - Statistiques
+2026-11-27 10:28:53 | admin@ecole.ma | LOGOUT | SUCCES - Déconnexion.
+2026-11-27 10:28:53 | admin@ecole.ma | DECONNEXION | Client déconnecté : /127.0.0.1:65160
+2026-11-27 10:55:49 | - | DEMARRAGE | Serveur en écoute sur le port 5001
+2026-11-27 10:56:18 | - | CONNEXION | Client connecté : /127.0.0.1:52558
+2026-11-27 10:56:18 | admin@ecole.ma | LOGIN | SUCCES - Bienvenue Administrateur.
+2026-11-27 10:56:19 | admin@ecole.ma | STATS | SUCCES - Statistiques
+2026-11-27 10:56:19 | admin@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:56:19 | admin@ecole.ma | LIST_RESERVATIONS | SUCCES - Réservations
+2026-11-27 10:56:19 | admin@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:56:25 | admin@ecole.ma | STATS | SUCCES - Statistiques
+2026-11-27 10:56:28 | admin@ecole.ma | LIST_RESERVATIONS | SUCCES - Réservations
+2026-11-27 10:56:28 | admin@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:56:53 | admin@ecole.ma | STATS | SUCCES - Statistiques
+2026-11-27 10:56:55 | admin@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:56:56 | admin@ecole.ma | LIST_RESERVATIONS | SUCCES - Réservations
+2026-11-27 10:56:56 | admin@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:57:19 | admin@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:57:24 | admin@ecole.ma | LIST_RESERVATIONS | SUCCES - Réservations
+2026-11-27 10:57:24 | admin@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:57:53 | admin@ecole.ma | LOGOUT | SUCCES - Déconnexion.
+2026-11-27 10:57:53 | admin@ecole.ma | DECONNEXION | Client déconnecté : /127.0.0.1:52558

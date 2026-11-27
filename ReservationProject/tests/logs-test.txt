@@ -1,0 +1,129 @@
+2026-11-27 10:51:16 | - | DEMARRAGE | Serveur en écoute sur le port 5055
+2026-11-27 10:51:16 | - | CONNEXION | Client connecté : /127.0.0.1:55997
+2026-11-27 10:51:16 | - | LOGIN | ECHEC - Email ou mot de passe incorrect.
+2026-11-27 10:51:16 | - | LOGIN | ECHEC - Email ou mot de passe incorrect.
+2026-11-27 10:51:16 | - | LIST_SALLES | ECHEC - Authentification requise.
+2026-11-27 10:51:16 | admin@ecole.ma | LOGIN | SUCCES - Bienvenue Administrateur.
+2026-11-27 10:51:16 | admin@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:51:16 | admin@ecole.ma | DECONNEXION | Client déconnecté : /127.0.0.1:55997
+2026-11-27 10:51:16 | - | CONNEXION | Client connecté : /127.0.0.1:56003
+2026-11-27 10:51:16 | ahmed@ecole.ma | LOGIN | SUCCES - Bienvenue Ahmed Benali.
+2026-11-27 10:51:16 | ahmed@ecole.ma | ADD_SALLE | ECHEC - Accès refusé : réservé à l'administrateur.
+2026-11-27 10:51:16 | ahmed@ecole.ma | DECONNEXION | Client déconnecté : /127.0.0.1:56003
+2026-11-27 10:51:16 | - | CONNEXION | Client connecté : /127.0.0.1:56005
+2026-11-27 10:51:16 | admin@ecole.ma | LOGIN | SUCCES - Bienvenue Administrateur.
+2026-11-27 10:51:16 | - | CONNEXION | Client connecté : /127.0.0.1:56007
+2026-11-27 10:51:16 | ahmed@ecole.ma | LOGIN | SUCCES - Bienvenue Ahmed Benali.
+2026-11-27 10:51:16 | - | CONNEXION | Client connecté : /127.0.0.1:56009
+2026-11-27 10:51:16 | salma@ecole.ma | LOGIN | SUCCES - Bienvenue Salma El Idrissi.
+2026-11-27 10:51:16 | admin@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:51:16 | ahmed@ecole.ma | ADD_RESERVATION | SUCCES - Réservation n°6 confirmée.
+2026-11-27 10:51:16 | ahmed@ecole.ma | LIST_RESERVATIONS | SUCCES - Réservations
+2026-11-27 10:51:16 | ahmed@ecole.ma | ADD_RESERVATION | ECHEC - L'heure de début doit être antérieure à l'heure de fin.
+2026-11-27 10:51:16 | ahmed@ecole.ma | ADD_RESERVATION | ECHEC - Impossible de réserver à une date passée.
+2026-11-27 10:51:16 | admin@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:51:16 | ahmed@ecole.ma | ADD_RESERVATION | ECHEC - Salle indisponible : elle n'est pas ouverte à la réservation.
+2026-11-27 10:51:16 | ahmed@ecole.ma | UPDATE_RESERVATION | SUCCES - Réservation n°6 modifiée.
+2026-11-27 10:51:16 | ahmed@ecole.ma | LIST_RESERVATIONS | SUCCES - Réservations
+2026-11-27 10:51:16 | ahmed@ecole.ma | SEARCH_RESERVATIONS | SUCCES - Recherche « TEST-crud »
+2026-11-27 10:51:16 | ahmed@ecole.ma | SEARCH_RESERVATIONS | SUCCES - Recherche « zzz-aucun-resultat »
+2026-11-27 10:51:16 | salma@ecole.ma | UPDATE_RESERVATION | ECHEC - Accès refusé : cette réservation appartient à un autre utilisateur.
+2026-11-27 10:51:16 | salma@ecole.ma | CANCEL_RESERVATION | ECHEC - Accès refusé : cette réservation appartient à un autre utilisateur.
+2026-11-27 10:51:16 | salma@ecole.ma | DELETE_RESERVATION | ECHEC - Accès refusé : cette réservation appartient à un autre utilisateur.
+2026-11-27 10:51:16 | ahmed@ecole.ma | CANCEL_RESERVATION | SUCCES - Réservation n°6 annulée.
+2026-11-27 10:51:16 | ahmed@ecole.ma | LIST_RESERVATIONS | SUCCES - Réservations
+2026-11-27 10:51:16 | salma@ecole.ma | ADD_RESERVATION | SUCCES - Réservation n°7 confirmée.
+2026-11-27 10:51:16 | salma@ecole.ma | LIST_RESERVATIONS | SUCCES - Réservations
+2026-11-27 10:51:16 | admin@ecole.ma | LIST_RESERVATIONS | SUCCES - Réservations
+2026-11-27 10:51:16 | admin@ecole.ma | DELETE_RESERVATION | SUCCES - Réservation n°7 supprimée.
+2026-11-27 10:51:16 | admin@ecole.ma | DELETE_RESERVATION | SUCCES - Réservation n°6 supprimée.
+2026-11-27 10:51:16 | admin@ecole.ma | LIST_RESERVATIONS | SUCCES - Réservations
+2026-11-27 10:51:16 | admin@ecole.ma | ADD_SALLE | SUCCES - Salle « TEST-Salle » ajoutée.
+2026-11-27 10:51:16 | admin@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:51:16 | admin@ecole.ma | ADD_SALLE | ECHEC - Une salle portant le nom « TEST-Salle » existe déjà.
+2026-11-27 10:51:16 | admin@ecole.ma | UPDATE_SALLE | SUCCES - Salle « TEST-Salle » modifiée.
+2026-11-27 10:51:16 | admin@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:51:16 | admin@ecole.ma | DELETE_SALLE | SUCCES - Salle supprimée.
+2026-11-27 10:51:16 | admin@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:51:16 | admin@ecole.ma | DELETE_SALLE | ECHEC - Suppression impossible : la salle possède des réservations.
+2026-11-27 10:51:16 | admin@ecole.ma | STATS | SUCCES - Statistiques
+2026-11-27 10:51:16 | salma@ecole.ma | DECONNEXION | Client déconnecté : /127.0.0.1:56009
+2026-11-27 10:51:16 | admin@ecole.ma | DECONNEXION | Client déconnecté : /127.0.0.1:56005
+2026-11-27 10:51:16 | ahmed@ecole.ma | DECONNEXION | Client déconnecté : /127.0.0.1:56007
+2026-11-27 10:51:16 | - | CONNEXION | Client connecté : /127.0.0.1:56044
+2026-11-27 10:51:16 | admin@ecole.ma | LOGIN | SUCCES - Bienvenue Administrateur.
+2026-11-27 10:51:16 | admin@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:51:16 | admin@ecole.ma | DECONNEXION | Client déconnecté : /127.0.0.1:56044
+2026-11-27 10:51:16 | - | CONNEXION | Client connecté : /127.0.0.1:56049
+2026-11-27 10:51:16 | - | CONNEXION | Client connecté : /127.0.0.1:56047
+2026-11-27 10:51:16 | - | CONNEXION | Client connecté : /127.0.0.1:56048
+2026-11-27 10:51:16 | salma@ecole.ma | LOGIN | SUCCES - Bienvenue Salma El Idrissi.
+2026-11-27 10:51:16 | ahmed@ecole.ma | LOGIN | SUCCES - Bienvenue Ahmed Benali.
+2026-11-27 10:51:16 | youssef@ecole.ma | LOGIN | SUCCES - Bienvenue Youssef Amrani.
+2026-11-27 10:51:16 | ahmed@ecole.ma | ADD_RESERVATION | SUCCES - Réservation n°8 confirmée.
+2026-11-27 10:51:16 | ahmed@ecole.ma | DECONNEXION | Client déconnecté : /127.0.0.1:56047
+2026-11-27 10:51:16 | salma@ecole.ma | ADD_RESERVATION | SUCCES - Réservation n°9 confirmée.
+2026-11-27 10:51:16 | salma@ecole.ma | DECONNEXION | Client déconnecté : /127.0.0.1:56049
+2026-11-27 10:51:16 | youssef@ecole.ma | ADD_RESERVATION | SUCCES - Réservation n°10 confirmée.
+2026-11-27 10:51:16 | youssef@ecole.ma | DECONNEXION | Client déconnecté : /127.0.0.1:56048
+2026-11-27 10:51:16 | - | CONNEXION | Client connecté : /127.0.0.1:56056
+2026-11-27 10:51:16 | admin@ecole.ma | LOGIN | SUCCES - Bienvenue Administrateur.
+2026-11-27 10:51:16 | admin@ecole.ma | SEARCH_RESERVATIONS | SUCCES - Recherche « TEST-multi- »
+2026-11-27 10:51:16 | admin@ecole.ma | DECONNEXION | Client déconnecté : /127.0.0.1:56056
+2026-11-27 10:51:16 | - | CONNEXION | Client connecté : /127.0.0.1:56059
+2026-11-27 10:51:16 | admin@ecole.ma | LOGIN | SUCCES - Bienvenue Administrateur.
+2026-11-27 10:51:16 | admin@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:51:16 | admin@ecole.ma | DECONNEXION | Client déconnecté : /127.0.0.1:56059
+2026-11-27 10:51:16 | - | CONNEXION | Client connecté : /127.0.0.1:56063
+2026-11-27 10:51:16 | - | CONNEXION | Client connecté : /127.0.0.1:56068
+2026-11-27 10:51:16 | - | CONNEXION | Client connecté : /127.0.0.1:56066
+2026-11-27 10:51:16 | - | CONNEXION | Client connecté : /127.0.0.1:56067
+2026-11-27 10:51:16 | - | CONNEXION | Client connecté : /127.0.0.1:56064
+2026-11-27 10:51:16 | - | CONNEXION | Client connecté : /127.0.0.1:56062
+2026-11-27 10:51:17 | - | CONNEXION | Client connecté : /127.0.0.1:56065
+2026-11-27 10:51:17 | salma@ecole.ma | LOGIN | SUCCES - Bienvenue Salma El Idrissi.
+2026-11-27 10:51:17 | youssef@ecole.ma | LOGIN | SUCCES - Bienvenue Youssef Amrani.
+2026-11-27 10:51:17 | ahmed@ecole.ma | LOGIN | SUCCES - Bienvenue Ahmed Benali.
+2026-11-27 10:51:17 | ahmed@ecole.ma | LOGIN | SUCCES - Bienvenue Ahmed Benali.
+2026-11-27 10:51:17 | - | CONNEXION | Client connecté : /127.0.0.1:56069
+2026-11-27 10:51:17 | ahmed@ecole.ma | LOGIN | SUCCES - Bienvenue Ahmed Benali.
+2026-11-27 10:51:17 | salma@ecole.ma | LOGIN | SUCCES - Bienvenue Salma El Idrissi.
+2026-11-27 10:51:17 | youssef@ecole.ma | LOGIN | SUCCES - Bienvenue Youssef Amrani.
+2026-11-27 10:51:17 | salma@ecole.ma | LOGIN | SUCCES - Bienvenue Salma El Idrissi.
+2026-11-27 10:51:17 | ahmed@ecole.ma | ADD_RESERVATION | SUCCES - Réservation n°11 confirmée.
+2026-11-27 10:51:17 | ahmed@ecole.ma | DECONNEXION | Client déconnecté : /127.0.0.1:56068
+2026-11-27 10:51:17 | youssef@ecole.ma | ADD_RESERVATION | ECHEC - Salle indisponible : elle est déjà réservée le 2028-01-03 de 10:00 à 12:00.
+2026-11-27 10:51:17 | youssef@ecole.ma | DECONNEXION | Client déconnecté : /127.0.0.1:56064
+2026-11-27 10:51:17 | salma@ecole.ma | ADD_RESERVATION | ECHEC - Salle indisponible : elle est déjà réservée le 2028-01-03 de 10:00 à 12:00.
+2026-11-27 10:51:17 | salma@ecole.ma | DECONNEXION | Client déconnecté : /127.0.0.1:56067
+2026-11-27 10:51:17 | salma@ecole.ma | ADD_RESERVATION | ECHEC - Salle indisponible : elle est déjà réservée le 2028-01-03 de 10:00 à 12:00.
+2026-11-27 10:51:17 | salma@ecole.ma | DECONNEXION | Client déconnecté : /127.0.0.1:56062
+2026-11-27 10:51:17 | youssef@ecole.ma | ADD_RESERVATION | ECHEC - Salle indisponible : elle est déjà réservée le 2028-01-03 de 10:00 à 12:00.
+2026-11-27 10:51:17 | youssef@ecole.ma | DECONNEXION | Client déconnecté : /127.0.0.1:56066
+2026-11-27 10:51:17 | salma@ecole.ma | ADD_RESERVATION | ECHEC - Salle indisponible : elle est déjà réservée le 2028-01-03 de 10:00 à 12:00.
+2026-11-27 10:51:17 | salma@ecole.ma | DECONNEXION | Client déconnecté : /127.0.0.1:56069
+2026-11-27 10:51:17 | ahmed@ecole.ma | ADD_RESERVATION | ECHEC - Salle indisponible : elle est déjà réservée le 2028-01-03 de 10:00 à 12:00.
+2026-11-27 10:51:17 | ahmed@ecole.ma | DECONNEXION | Client déconnecté : /127.0.0.1:56065
+2026-11-27 10:51:17 | ahmed@ecole.ma | ADD_RESERVATION | ECHEC - Salle indisponible : elle est déjà réservée le 2028-01-03 de 10:00 à 12:00.
+2026-11-27 10:51:17 | ahmed@ecole.ma | DECONNEXION | Client déconnecté : /127.0.0.1:56063
+2026-11-27 10:51:17 | - | CONNEXION | Client connecté : /127.0.0.1:56086
+2026-11-27 10:51:17 | admin@ecole.ma | LOGIN | SUCCES - Bienvenue Administrateur.
+2026-11-27 10:51:17 | admin@ecole.ma | SEARCH_RESERVATIONS | SUCCES - Recherche « TEST-course- »
+2026-11-27 10:51:17 | admin@ecole.ma | DECONNEXION | Client déconnecté : /127.0.0.1:56086
+2026-11-27 10:51:17 | - | CONNEXION | Client connecté : /127.0.0.1:56097
+2026-11-27 10:51:17 | admin@ecole.ma | LOGIN | SUCCES - Bienvenue Administrateur.
+2026-11-27 10:51:17 | admin@ecole.ma | LIST_RESERVATIONS | SUCCES - Réservations
+2026-11-27 10:51:17 | admin@ecole.ma | EXPORT_CSV test | SUCCES - action côté client
+2026-11-27 10:51:17 | admin@ecole.ma | DECONNEXION | Client déconnecté : /127.0.0.1:56097
+2026-11-27 10:51:17 | - | CONNEXION | Client connecté : /127.0.0.1:56100
+2026-11-27 10:51:17 | ahmed@ecole.ma | LOGIN | SUCCES - Bienvenue Ahmed Benali.
+2026-11-27 10:51:17 | ahmed@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:51:17 | - | ARRET | Serveur arrêté (port 5055)
+2026-11-27 10:51:17 | ahmed@ecole.ma | DECONNEXION | Client déconnecté : /127.0.0.1:56100
+2026-11-27 10:51:17 | - | DEMARRAGE | Serveur en écoute sur le port 5055
+2026-11-27 10:51:17 | - | CONNEXION | Client connecté : /127.0.0.1:56104
+2026-11-27 10:51:17 | ahmed@ecole.ma | LOGIN | SUCCES - Bienvenue Ahmed Benali.
+2026-11-27 10:51:17 | ahmed@ecole.ma | LIST_SALLES | SUCCES - Salles
+2026-11-27 10:51:17 | ahmed@ecole.ma | DECONNEXION | Client déconnecté : /127.0.0.1:56104
+2026-11-27 10:51:17 | - | ARRET | Serveur arrêté (port 5055)
+2026-11-27 10:51:17 | - | ARRET | Serveur arrêté (port 5055)

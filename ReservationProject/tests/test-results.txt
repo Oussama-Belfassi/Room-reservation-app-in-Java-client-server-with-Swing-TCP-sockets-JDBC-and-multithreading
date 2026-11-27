@@ -1,0 +1,58 @@
+
+== 1. Authentification
+[ OK ] Mauvais mot de passe refusé
+[ OK ] Email inconnu refusé
+[ OK ] Requête sans authentification refusée
+[ OK ] Connexion admin acceptée
+[ OK ] Liste des salles après authentification
+[ OK ] Connexion utilisateur simple acceptée
+[ OK ] USER ne peut pas ajouter de salle
+
+== 2. Opérations CRUD (réservations et salles)
+[ OK ] Ajout d'une réservation (« Réservation n°6 confirmée. »)
+[ OK ] La réservation apparaît dans la liste
+[ OK ] Heure de début >= fin refusée
+[ OK ] Date passée refusée
+[ OK ] Salle indisponible (hors service) refusée
+[ OK ] Modification enregistrée (09:00-11:00)
+[ OK ] Recherche par mot-clé
+[ OK ] Recherche sans résultat
+[ OK ] Un autre utilisateur ne peut pas modifier la réservation
+[ OK ] Un autre utilisateur ne peut pas l'annuler
+[ OK ] Un autre utilisateur ne peut pas la supprimer
+[ OK ] Annulation : statut ANNULEE
+[ OK ] Le créneau annulé est de nouveau réservable
+[ OK ] Suppression (admin) : plus aucune réservation TEST
+[ OK ] Admin : ajout d'une salle
+[ OK ] Nom de salle en double refusé
+[ OK ] Admin : modification d'une salle
+[ OK ] Admin : suppression d'une salle
+[ OK ] Salle avec réservations non supprimable
+[ OK ] Statistiques cohérentes (5 réservations, 5 salles)
+
+== 3. Trois clients connectés simultanément
+[ OK ] 3 clients connectés simultanément ont tous été servis
+[ OK ] Les 3 réservations sont en base
+
+== 4. Réservations concurrentes (même salle, même créneau)
+[ OK ] Serveur : exactement 1 client sur 8 obtient la réservation
+[ OK ] Serveur : les 7 autres reçoivent « salle indisponible »
+[ OK ] Base : une seule réservation confirmée pour le créneau
+[ OK ] Base seule (sans verrou serveur) : 1 succès, 7 refus (obtenu 1/7)
+
+== 5. Fichiers : logs.txt, export CSV, sérialisation binaire
+[ OK ] CSV : en-tête + 1 ligne par réservation (10)
+[ OK ] CSV : colonnes attendues
+[ OK ] CSV : échappement des « ; » et des guillemets
+[ OK ] Binaire : relecture identique (10 réservations)
+[ OK ] logs.txt : date | utilisateur | opération | résultat
+[ OK ] logs.txt : échecs enregistrés (ECHEC)
+[ OK ] logs.txt : évènement client EXPORT_CSV
+
+== 6. Perte de connexion avec le serveur
+[ OK ] Client connecté avant la panne
+[ OK ] Perte de connexion détectée proprement (ConnectionLostException, pas de blocage)
+[ OK ] Reconnexion impossible tant que le serveur est arrêté (erreur propre)
+[ OK ] Après redémarrage : reconnexion + ré-authentification automatiques
+
+RESULTAT : 44 test(s) réussi(s), 0 échec(s)
